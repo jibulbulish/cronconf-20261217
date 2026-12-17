@@ -10,7 +10,7 @@ from pathlib import Path
 
 TEXT = (
     "I wasn't spamming you every minute; I was celebrating our "
-    "monthly anniversary 43,200 times."
+    "monthly anniversary 43,200 times. You're welcome."
 )
 
 
